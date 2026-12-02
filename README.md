@@ -1,19 +1,23 @@
-# Hi, I'm Cliccato! 👋
+# Hey, I'm Cliccato! 👋
 
-I'm a passionate developer interested in IT. Here, you'll find some information about me and my work.
+💻 Developer passionate about programming and technology.
 
-## Skills
+I enjoy exploring different programming languages,
+experimenting with new tools, and building things
+that help me learn something new.
 
-Here are some of my key skills:
+## 🛠️ Tech Stack
 
-<img src="https://skillicons.dev/icons?i=c,r,python,golang,java,html,css,git,vscode,linux&perline=10">
+<img src="https://skillicons.dev/icons?i=c,r,python,go,java,html,css,git,vscode,linux&perline=10">
 
-## Connect with Me
+## 📫 Contact
 
-- [Telegram](https://t.me/cliccato)
+[![Telegram](https://img.shields.io/badge/Telegram-Contact-26A5E4?style=flat-square&logo=telegram)](https://t.me/cliccato)
 
-<br><br>
+---
 
-Thanks for visiting my profile! 🙌
-
-![](https://komarev.com/ghpvc/?username=cliccato&abbreviated=true&color=green)
+<p align="center">
+  <i>Learning, coding, and exploring.</i>
+  <br>
+  <img src="https://komarev.com/ghpvc/?username=cliccato&abbreviated=true&color=green">
+</p>
